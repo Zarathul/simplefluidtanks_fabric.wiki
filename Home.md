@@ -6,7 +6,7 @@ Simple Fluid Tanks is a mod that allows you to store fluids in an expandable mul
 
 * No fixed layout. Build in almost any size and shape you want.
 * Comparator support.
-* In-game mod configuration.
+* In-game mod configuration (/sft config).
 
 # Recipes
 
@@ -45,3 +45,9 @@ The valve
 There can be only one valve per multiblock structure. Putting fluid into a tank or getting it out can only be done via the valve. To do so, either use buckets or transportation methods added by other mods that use Forge's Fluid API (e.g. some sort of pipes). To get an indication how full the tank is, or for automation purposes, you can place a comparator next to a valve. It works exactly like it does with chests. The fuller the tank, the stronger the emitted signal.
 
 ![](https://github.com/Zarathul/mcmodwikis/blob/master/simplefluidtanks/comparator.jpg)
+
+## Ingame Config UI
+
+Use the slash command "/sft config" to show the ingame configuration UI.
+
+![](https://github.com/Zarathul/mcmodwikis/blob/master/simplefluidtanks/ingame_config_ui.png)
