@@ -24,6 +24,10 @@ Wrench (iron ingots)
 
 ![](https://github.com/Zarathul/mcmodwikis/blob/master/simplefluidtanks/wrench.png)
 
+Portable tank (slimeball, iron ingots, gold ingots, fluid tank)
+
+![](https://github.com/Zarathul/mcmodwikis/blob/master/simplefluidtanks/portable_tank_recipe.png)
+
 # Mechanics
  
 ## The multiblock structure
