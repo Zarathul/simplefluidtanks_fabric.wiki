@@ -5,7 +5,6 @@ Simple Fluid Tanks is a mod that allows you to store fluids in an expandable mul
 # Features
 
 * No fixed layout. Build in almost any size and shape you want.
-* Compatible with mods that support the Forge Fluid API.
 * Comparator support.
 * In-game mod configuration.
 
